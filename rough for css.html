@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        /* Form Styling */
+        form {
+            background-color: white;
+            width: 100%;
+            max-width: 450px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Form Divisions */
+        form div {
+            margin-bottom: 18px;
+        }
+
+        /* Labels */
+        label {
+            display: block;
+            font-size: 15px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        /* Input, Select and Textarea */
+        input:not([type="radio"]),
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s ease;
+        }
+
+        /* Focus Effect */
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Subscription Plan */
+        form p {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 12px;
+        }
+
+        input[type="radio"] {
+            accent-color: #667eea;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+
+        input[type="radio"]+label {
+            display: inline-block;
+            margin-right: 15px;
+            font-weight: normal;
+            cursor: pointer;
+        }
+
+        /* Textarea */
+        textarea {
+            resize: vertical;
+        }
+
+        /* Submit Button */
+        button {
+            width: 100%;
+            padding: 13px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            form {
+                padding: 22px;
+            }
+
+            input[type="radio"]+label {
+                margin-right: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <form action="/submit.php">
+
+        <!-- Name -->
+        <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        </div>
+
+        <!-- Phone -->
+        <div>
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="Enter phone no" required>
+        </div>
+
+        <!-- Email -->
+        <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required>
+        </div>
+
+        <!-- Password -->
+        <div>
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter your password" required>
+        </div>
+
+        <!-- Date of Birth -->
+        <div>
+            <label for="dob">DOB</label>
+            <input id="dob" name="dob" type="date" required>
+        </div>
+
+        <!-- Subscription Plan -->
+        <div>
+            <p>Subscription Plan</p>
+
+            <input id="basic" type="radio" name="subscription" value="basic" required>
+            <label for="basic">BASIC</label>
+
+            <input id="vip" type="radio" name="subscription" value="vip">
+            <label for="vip">VIP</label>
+
+            <input id="plus" type="radio" name="subscription" value="plus">
+            <label for="plus">PLUS</label>
+        </div>
+
+        <!-- Gender -->
+        <div>
+            <label for="gender">Gender</label>
+
+            <select id="gender" name="gender" required>
+                <option value="" disabled selected>
+                    Select your gender
+                </option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <!-- Comments -->
+        <div>
+            <label for="comments">Comments</label>
+
+            <textarea id="comments" name="comments" placeholder="Enter your comments" rows="4"></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+
+</body>
+
+</html>

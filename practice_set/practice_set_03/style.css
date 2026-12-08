@@ -1,0 +1,90 @@
+
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Scoreboard Table */
+table {
+    width: 80%;
+    max-width: 700px;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Table Header */
+thead {
+    background-color: #16a085;
+    color: white;
+}
+
+th {
+    padding: 18px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Table Body */
+td {
+    padding: 16px 20px;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Alternate Row Colors */
+tbody tr:nth-child(even) {
+    background-color: #ecf0f1;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Hover Effect */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background-color: #d1f2eb;
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+/* First Column */
+td:first-child {
+    font-weight: 600;
+    color: #16a085;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    table {
+        width: 95%;
+    }
+
+    th, td {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+}
