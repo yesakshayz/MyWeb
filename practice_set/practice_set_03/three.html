@@ -3,10 +3,8 @@
 
 
 
-
-
-
 <!-- Create an HTML form for a travel website to book a vacation -->
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -14,82 +12,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Web</title>
+
+    <title>Travel - Book a Vacation</title>
+
+    <link rel="stylesheet" href="travelsite.css">
 </head>
 
 <body>
 
-    <form action="/submit.php">
+    <form action="/submit.php" method="POST">
 
+        <!-- Name -->
         <div>
-            <label for="name" id="name">Name</label>
-            <input type="text" placeholder="Enter your name" required>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
         </div>
 
+        <!-- Phone -->
         <div>
-            <label for="phone" id="Phone">Phone</label>
-            <input type="tel" placeholder="Enter your mobile" required>
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your mobile" required>
         </div>
 
+        <!-- Email -->
         <div>
-            <label for="email" id="email">Email</label>
-            <input type="email" placeholder="Enter your email" required>
-
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
         </div>
 
+        <!-- Date of Birth -->
         <div>
             <label for="dob">DOB</label>
             <input type="date" id="dob" name="dob" required>
-
         </div>
 
+        <!-- Subscription Plan -->
         <div>
-            SUBSCRIPTION PLAN
+            <p>SUBSCRIPTION PLAN</p>
+
+            <input id="basic" type="radio" name="subscription" value="basic" required>
+            <label for="basic">BASIC</label>
+
+            <input id="vip" type="radio" name="subscription" value="vip">
+            <label for="vip">VIP</label>
+
+            <input id="plus" type="radio" name="subscription" value="plus">
+            <label for="plus">PLUS</label>
         </div>
 
-
-        <input id="basic" type="radio" name="Subscription" value="basic">
-        <label for="vasic">BASIC</label>
-
-        <input id="vip" type="radio" name="Subscription" value="basic">
-        <label for="vip">VIP</label>
-
-        <input id="plus" type="radio" name="Subscription" value="plus">
-        <label for="Subscription">PLUS</label>
-
-
+        <!-- Gender -->
         <div>
-
             <label for="gender">Gender</label>
 
             <select name="gender" id="gender" required>
                 <option value="" disabled selected>Select your gender</option>
-
-
                 <option value="male">Male</option>
                 <option value="female">Female</option>
                 <option value="other">Other</option>
-
             </select>
-
-
         </div>
 
+        <!-- Address -->
         <div>
             <label for="add">Address:</label>
 
-            <textarea name="Address" id="add" placeholder="Your address" rows="4"></textarea>
-
+            <textarea name="address" id="add" placeholder="Your address here" rows="4" required></textarea>
         </div>
 
+        <!-- Submit Button -->
         <div>
             <button type="submit">Submit</button>
         </div>
 
     </form>
 
-
-
 </body>
 
 </html>
+
