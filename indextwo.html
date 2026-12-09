@@ -1,13 +1,6 @@
-<!-- 
 
-//website layout
-*semantic tags
-*Semantic tags add meaning to your HTML.
-They tell both the browser and the developer what kind of content is being presented.
 
-Here are some of the key semantic tags you must know about:
 
- -->
 
 
 <!DOCTYPE html>
@@ -22,68 +15,122 @@ Here are some of the key semantic tags you must know about:
 <body>
 
     <!-- Header Section -->
-    <!-- <header>: Used to represent the top section of a web page, often containing headings, logos, and navigation. -->
+    <!--
+        <header>: Defines the introductory section of a webpage.
+        It commonly contains a logo, heading, or navigation menu.
+    -->
+
     <header>
         <h1>My Website</h1>
 
-        <!-- <nav>: Signifies a navigation menu on a web page. -->
+        <!--
+            <nav>: Defines a navigation section containing
+            important links that help users navigate the website.
+        -->
+
         <nav>
             <ul>
-                <li><a href="/home" target="_blank">Home</a></li>
-                <li><a href="/about" target="_blank">About</a></li>
-                <li><a href="/services" target="_blank">Services</a></li>
-                <li><a href="/contact" target="_blank">Contact</a></li>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
                 <li>
-                    <a href="https://www.instagram.com/yesakshayz?gwpx=eTJuMDU1cXNvMm9q" target="_blank">Insta</a>
+                    <a href="https://www.instagram.com/yesakshayz/" target="_blank">
+                        Instagram
+                    </a>
                 </li>
             </ul>
         </nav>
     </header>
 
-    <!-- <main>: Represents the main content area of a web page. -->
+
+    <!-- Main Content Section -->
+    <!--
+        <main>: Represents the main content of a webpage.
+        It contains the primary information that users visit
+        the page to see.
+    -->
+
     <main>
 
-        <!-- <article>:  Indicates a self-contained piece of content, such as a blog post or news article. -->
+        <!--
+            <article>: Defines independent, self-contained
+            content, such as a blog post or news article.
+        -->
+
         <article>
             <h2>Article Title</h2>
 
-            <!-- <section>: Represents a thematic grouping of content on a web page -->
-            <section>
+            <!--
+                <section>: Groups related content together
+                under a common theme or heading.
+            -->
 
-<!--            The <div> tag is often used as a container for other elements. It is a block-level element, 
-                meaning it always takes up the full width available not like span or other tag. -->
+            <section>
+                <h3>Introduction</h3>
+                <p>Content here.</p>
+
+                <!--
+                    <div>: A non-semantic container used to
+                    group multiple HTML elements together,
+                    and take 100% width.
+
+                    It is a block-level element by default,
+                    meaning it starts on a new line and
+                    generally takes up the available width.
+                -->
+
                 <div>
-                    <h1>This is a heading inside a div.</h1>
+                    <h3>This is a heading inside a div.</h3>
                     <p>This is a paragraph inside a div.</p>
                 </div>
-                <h3>Introduction</h3>
-                <p>Content here</p>
+
             </section>
         </article>
 
-        <!-- <figure> and <figcaption>: Used for images with captions. -->
+
+        <!--
+            <figure>: Represents self-contained content,
+            such as an image, diagram, or illustration.
+
+            <figcaption>: Provides a caption or description
+            for the content inside the figure.
+        -->
+
         <figure>
-            <img src="image.jpg" alt="An example image">
+            <img src="diagram_semantic_tags.png" alt="An example image" height="500" width="500">
             <figcaption>
                 This is an example image.
             </figcaption>
         </figure>
 
-        <!-- <aside>: Contains content related to the main content. -->
+
+        <!--
+            <aside>: Represents additional content related
+            to the main content, such as related links,
+            advertisements, or a sidebar.
+        -->
+
         <aside>
             <h3>Related Information</h3>
-            <p>This is an aside content.</p>
+            <p>This is some additional content.</p>
         </aside>
 
     </main>
 
-    <!-- <footer>: Holds footer information. -->
+
+    <!--
+        <footer>: Defines the footer section of a webpage.
+        It commonly contains copyright information,
+        contact details, and additional links.
+    -->
+
     <footer>
         <p>Copyright &copy; 2026</p>
     </footer>
 
-
-
 </body>
 
 </html>
+
+
